@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-box">
+        <h2>Application Generator</h2>
+
+        <div class="form-group">
+          <label for="type">Select Application Type</label>
+          <select id="type">
+            <option value="leave">Leave Application</option>
+            <option value="job">Job Application</option>
+            <option value="general">General Application</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Enter subject" />
+        </div>
+
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+        </div>
+
+        <div class="form-group">
+          <label for="to">To (Receiver)</label>
+          <input type="text" id="to" placeholder="Enter receiver name" />
+        </div>
+
+        <div class="form-group">
+          <label for="school">School/Company Name</label>
+          <input type="text" id="school" placeholder="Enter School or Company" />
+        </div>
+
+        <div class="form-group">
+          <label for="city">City</label>
+          <input type="text" id="city" placeholder="Enter city name" />
+        </div>
+
+        <div class="form-group">
+          <label for="town">Town</label>
+          <input type="text" id="town" placeholder="Enter town name" />
+        </div>
+
+        <div class="form-group">
+          <label for="reason">Reason</label>
+          <textarea
+            id="reason"
+            rows="4"
+            placeholder="Enter your reason"
+          ></textarea>
+        </div>
+
+        <button onclick="generateApplication()">Generate</button>
+      </div>
+
+      <div class="output-box">
+        <h2>Generated Application</h2>
+        <div class="output" id="output">
+          Your application will appear here...
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
